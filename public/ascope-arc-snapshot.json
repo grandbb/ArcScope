@@ -1,6 +1,6 @@
 {
   "supply": 10000000000,
-  "holderCount": 36,
+  "holderCount": 38,
   "holders": [
     {
       "address": "0xfc856c14bb9425cbfae88592cf3d14310d1b9663",
@@ -58,13 +58,57 @@
     },
     {
       "address": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "balance": 500833235,
-      "share": 5.00833235,
+      "balance": 278333236,
+      "share": 2.78333236,
       "label": "FBO ARC presale"
     }
   ],
-  "other": 319166765,
+  "other": 541666764,
   "transfers": [
+    {
+      "hash": "0x33348334f1bafa9a8e687a310d5b052dac5b9fc17ae9eb88625ca00fcf155a78",
+      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
+      "to": "0x8c9e97b5feb110ce785b49f48d359d7202b927ac",
+      "fromLabel": "FBO ARC presale",
+      "toLabel": null,
+      "amount": 189166656,
+      "timestamp": 1797388965000,
+      "block": 36591641,
+      "logIndex": 0
+    },
+    {
+      "hash": "0xca6be13516ebc0221b8973b59f3ab0af4bba8441e0469ac9b8b4c8f929dea776",
+      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
+      "to": "0x54928ca62f1e6ea1d8cb8c33f9bd0d1966a74f9b",
+      "fromLabel": "FBO ARC presale",
+      "toLabel": null,
+      "amount": 33333323,
+      "timestamp": 1797382875000,
+      "block": 36579461,
+      "logIndex": 0
+    },
+    {
+      "hash": "0x7a2b2e06d6297a27c45c30563a9e636a48aab7a2717363f01e1d1674e88d85c1",
+      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
+      "to": "0x54928ca62f1e6ea1d8cb8c33f9bd0d1966a74f9b",
+      "fromLabel": "FBO ARC presale",
+      "toLabel": null,
+      "amount": 10,
+      "timestamp": 1797372149000,
+      "block": 36558008,
+      "logIndex": 0
+    },
+    {
+      "hash": "0xf97cc345c4d63eaeb0afd1ad15d477d9a51529aa78ff594a5f1b4b26f9fb87ab",
+      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
+      "to": "0x8c9e97b5feb110ce785b49f48d359d7202b927ac",
+      "fromLabel": "FBO ARC presale",
+      "toLabel": null,
+      "amount": 10,
+      "timestamp": 1797354511000,
+      "block": 36522748,
+      "logIndex": 0
+    },
     {
       "hash": "0x4d3acdfb641633fe552354204d0d8381044973ec8ff67c151b20a07ed25fc3e2",
       "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
@@ -125,50 +169,10 @@
       "amount": 25738194.61,
       "timestamp": 1792018245000,
       "block": 25995813
-    },
-    {
-      "hash": "0x124ae028958d327ef90a79c9ecb46751b5c63aba373d54d8012511341192c4ca",
-      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "to": "0x86d88cb1855fdc1f5c38ace084a75fc4ff6b9fdc",
-      "fromLabel": "FBO ARC presale",
-      "toLabel": null,
-      "amount": 23641865.93,
-      "timestamp": 1792018227000,
-      "block": 25995778
-    },
-    {
-      "hash": "0xf08147359b965d955f0f22194d065961372e9ff8ec3f7683d68a76419e6dec01",
-      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "to": "0x410aedb84193182b72df55498a03fe6dfc89ee82",
-      "fromLabel": "FBO ARC presale",
-      "toLabel": null,
-      "amount": 26283509.06,
-      "timestamp": 1792018208000,
-      "block": 25995740
-    },
-    {
-      "hash": "0xd656c51badc39e07fe3cfafd4e7aacb8ed40294619defa4f75d27888f5e8eaf5",
-      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "to": "0x75a4c1180fdc5120f51aef9497ff4316e5f5dcd4",
-      "fromLabel": "FBO ARC presale",
-      "toLabel": null,
-      "amount": 24957136.72,
-      "timestamp": 1792018189000,
-      "block": 25995703
-    },
-    {
-      "hash": "0x3c0e2c437d6d25db26ee77def1583b39d983be8203e3480f64903abc88d52035",
-      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "to": "0x8e8c792fb59d4f01126212648d39d4f03f16c403",
-      "fromLabel": "FBO ARC presale",
-      "toLabel": null,
-      "amount": 25412698.29,
-      "timestamp": 1792018169000,
-      "block": 25995663
     }
   ],
-  "updatedAt": "2026-12-15T14:06:15.914Z",
-  "checkedBlock": 36500852,
+  "updatedAt": "2026-12-16T07:01:46.280Z",
+  "checkedBlock": 36622696,
   "holderAddresses": [
     "0xfc856c14bb9425cbfae88592cf3d14310d1b9663",
     "0xd94a35b51ff932910df4f540a66f362e6831be31",
@@ -205,6 +209,8 @@
     "0xde097046fb4626bbd761b9c839bdeb221fcedd47",
     "0xf781a814b40aff629127f0316c672ff33455e683",
     "0xf9c87fd94a30ac13c7fa8943e6815026f3cfc673",
-    "0x0ee66515bc1cd4fc59690abe7179b38aa28abcd0"
+    "0x0ee66515bc1cd4fc59690abe7179b38aa28abcd0",
+    "0x8c9e97b5feb110ce785b49f48d359d7202b927ac",
+    "0x54928ca62f1e6ea1d8cb8c33f9bd0d1966a74f9b"
   ]
 }
