@@ -1,6 +1,6 @@
 {
   "supply": 10000000000,
-  "holderCount": 38,
+  "holderCount": 39,
   "holders": [
     {
       "address": "0xfc856c14bb9425cbfae88592cf3d14310d1b9663",
@@ -58,13 +58,24 @@
     },
     {
       "address": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "balance": 278333236,
-      "share": 2.78333236,
+      "balance": 278333226,
+      "share": 2.7833322600000003,
       "label": "FBO ARC presale"
     }
   ],
-  "other": 541666764,
+  "other": 541666774,
   "transfers": [
+    {
+      "hash": "0x927149acd1f7d12cb797b152a9b0257afb50d6911a46cc989f3791c69b56ab88",
+      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
+      "to": "0x531bd77bab26d0bf862c34bc6a593349289b49c7",
+      "fromLabel": "FBO ARC presale",
+      "toLabel": null,
+      "amount": 10,
+      "timestamp": 1798060474000,
+      "block": 37934638,
+      "logIndex": 0
+    },
     {
       "hash": "0x33348334f1bafa9a8e687a310d5b052dac5b9fc17ae9eb88625ca00fcf155a78",
       "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
@@ -159,20 +170,10 @@
       "amount": 24502607.38,
       "timestamp": 1792018256000,
       "block": 25995835
-    },
-    {
-      "hash": "0x796954594c553579dd8a31c48443d96743bc457257fed7c7053e71f448b47839",
-      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "to": "0x73563c1ca76de384823a300ac3c9598a31e4a471",
-      "fromLabel": "FBO ARC presale",
-      "toLabel": null,
-      "amount": 25738194.61,
-      "timestamp": 1792018245000,
-      "block": 25995813
     }
   ],
-  "updatedAt": "2026-12-23T17:58:01.356Z",
-  "checkedBlock": 37911033,
+  "updatedAt": "2026-12-23T23:11:43.567Z",
+  "checkedBlock": 37948678,
   "holderAddresses": [
     "0xfc856c14bb9425cbfae88592cf3d14310d1b9663",
     "0xd94a35b51ff932910df4f540a66f362e6831be31",
@@ -211,6 +212,7 @@
     "0xf9c87fd94a30ac13c7fa8943e6815026f3cfc673",
     "0x0ee66515bc1cd4fc59690abe7179b38aa28abcd0",
     "0x8c9e97b5feb110ce785b49f48d359d7202b927ac",
-    "0x54928ca62f1e6ea1d8cb8c33f9bd0d1966a74f9b"
+    "0x54928ca62f1e6ea1d8cb8c33f9bd0d1966a74f9b",
+    "0x531bd77bab26d0bf862c34bc6a593349289b49c7"
   ]
 }
