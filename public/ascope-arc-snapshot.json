@@ -58,13 +58,24 @@
     },
     {
       "address": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "balance": 278333226,
-      "share": 2.7833322600000003,
+      "balance": 194999903,
+      "share": 1.9499990299999999,
       "label": "FBO ARC presale"
     }
   ],
-  "other": 541666774,
+  "other": 625000097,
   "transfers": [
+    {
+      "hash": "0x899583ebf4dd7a777e810862f565a258fbe2a643b7eaf6f73512460eff970392",
+      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
+      "to": "0x531bd77bab26d0bf862c34bc6a593349289b49c7",
+      "fromLabel": "FBO ARC presale",
+      "toLabel": null,
+      "amount": 83333323,
+      "timestamp": 1798138352000,
+      "block": 38090350,
+      "logIndex": 0
+    },
     {
       "hash": "0x927149acd1f7d12cb797b152a9b0257afb50d6911a46cc989f3791c69b56ab88",
       "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
@@ -160,20 +171,10 @@
       "amount": 25163231.45,
       "timestamp": 1792018270000,
       "block": 25995862
-    },
-    {
-      "hash": "0x5a618701af16f508d1e88e52d2db5eba5b40e47207f40c0086c834815bda49b5",
-      "from": "0x67e2a7ad4e9c2cfe63a265a053f87fb675ac1269",
-      "to": "0x46eaa5290f6f011e2c72024e5d9c4ab7025ef011",
-      "fromLabel": "FBO ARC presale",
-      "toLabel": null,
-      "amount": 24502607.38,
-      "timestamp": 1792018256000,
-      "block": 25995835
     }
   ],
-  "updatedAt": "2026-12-24T11:40:14.663Z",
-  "checkedBlock": 38038475,
+  "updatedAt": "2026-12-24T18:54:18.776Z",
+  "checkedBlock": 38090543,
   "holderAddresses": [
     "0xfc856c14bb9425cbfae88592cf3d14310d1b9663",
     "0xd94a35b51ff932910df4f540a66f362e6831be31",
